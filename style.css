@@ -1,0 +1,345 @@
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    html{
+    scroll-behavior: smooth;
+    }
+    body{
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    color: #e8ecff;
+    background-color: #070b1f;
+    background-image:
+        radial-gradient(1.5px 1.5px at 20px 30px, #ffffff, transparent),
+        radial-gradient(1px 1px at 90px 120px, #cfd8ff, transparent),
+        radial-gradient(1.5px 1.5px at 160px 60px, #ffffff, transparent),
+        radial-gradient(1px 1px at 210px 190px, #ffe9b8, transparent),
+        radial-gradient(1px 1px at 60px 220px, #ffffff, transparent),
+        radial-gradient(1px 1px at 130px 20px, #cfd8ff, transparent),
+        radial-gradient(1px 1px at 40px 90px, #ffffff, transparent);
+    background-size: 250px 250px;
+    }
+    h1, h2, h3{
+    line-height: 1.2;
+    }
+    a{
+    color: inherit;
+    }
+    a:focus-visible{
+    outline: 3px solid #ffc46b;
+    outline-offset: 3px;
+    }
+    .site-header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 8%;
+    background-color: rgba(7, 11, 31, 0.92);
+    border-bottom: 1px solid #263059;
+    }
+    .logo{
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ffc46b;
+    text-decoration: none;
+    }
+    .site-header nav a{
+    margin-left: 26px;
+    color: #9aa4cf;
+    text-decoration: none;
+    }
+    .site-header nav a:hover{
+    color: #ffc46b;
+    }
+    .btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    background-color: #ffc46b;
+    color: #070b1f;
+    font-weight: bold;
+    text-decoration: none;
+    }
+    .btn:hover{
+    background-color: #ffdca3;
+    }
+    .hero{
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 0 8%;
+    }
+    .hero-text{
+    max-width: 540px;
+    }
+    .hero h1{
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+    }
+    .hero p{
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: #c3cbee;
+    }
+    .hero-planet{
+    position: relative;
+    flex: 0 0 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 32% 30%, #ffe2a8 0%, #e0a24a 45%, #8c5320 100%);
+    box-shadow: 0 0 80px 10px rgba(255, 196, 107, 0.3);
+    }
+    .hero-planet::after{
+    content: "";
+    position: absolute;
+    left: -45%;
+    right: -45%;
+    top: 38%;
+    height: 26%;
+    border: 10px solid rgba(255, 226, 168, 0.65);
+    border-radius: 50%;
+    transform: rotate(-16deg);
+    }
+    .planets,
+    .facts,
+    .about{
+    padding: 80px 8%;
+    }
+    .planets h2,
+    .facts h2,
+    .about h2{
+    font-size: 2.2rem;
+    margin-bottom: 14px;
+    }
+    .intro{
+    margin-bottom: 40px;
+    color: #9aa4cf;
+    }
+    .card-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    }
+    .card{
+    padding: 24px;
+    border: 1px solid #263059;
+    border-radius: 14px;
+    background-color: #111833;
+    }
+    .card:hover{
+    border-color: #ffc46b;
+    }
+    .card h3{
+    font-size: 1.4rem;
+    }
+    .tag{
+    margin-bottom: 14px;
+    color: #ffc46b;
+    font-size: 0.9rem;
+    }
+    .stats{
+    margin-bottom: 14px;
+    padding: 10px 0;
+    border-top: 1px solid #263059;
+    border-bottom: 1px solid #263059;
+    }
+    .stats div{
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 0;
+    font-size: 0.92rem;
+    }
+    .stats dt{
+    color: #9aa4cf;
+    }
+    .card p:last-child{
+    font-size: 0.95rem;
+    color: #c3cbee;
+    }
+    .planet{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin: 8px auto 22px;
+    border-radius: 50%;
+    }
+    .mercury{
+    background: radial-gradient(circle at 30% 30%, #d6d1ca, #8b857d 60%, #55504a);
+    }
+    .venus{
+    background: radial-gradient(circle at 30% 30%, #f7dfa5, #d7a24c 60%, #8e6224);
+    }
+    .earth{
+    background:
+        radial-gradient(circle at 38% 42%, #4fa35a 0 14%, transparent 15%),
+        radial-gradient(circle at 66% 62%, #4fa35a 0 11%, transparent 12%),
+        radial-gradient(circle at 30% 30%, #6bb7f2, #1f63b5 65%, #0f3a73);
+    }
+    .mars{
+    background: radial-gradient(circle at 30% 30%, #f0997a, #c1502e 60%, #6e2a15);
+    }
+    .jupiter{
+    background: linear-gradient(to bottom, #e8d2b0 0 18%, #b9835a 18% 32%, #ead9bd 32% 46%, #a8683f 46% 58%, #e6cfae 58% 76%, #b98a63 76% 100%);
+    }
+    .saturn{
+    background: radial-gradient(circle at 30% 30%, #f3e1b0, #d6b36a 60%, #8f7236);
+    }
+    .saturn::after{
+    content: "";
+    position: absolute;
+    left: -32%;
+    right: -32%;
+    top: 36%;
+    height: 28%;
+    border: 5px solid rgba(240, 220, 170, 0.7);
+    border-radius: 50%;
+    transform: rotate(-16deg);
+    }
+    .uranus{
+    background: radial-gradient(circle at 30% 30%, #c8f3f1, #7fd1d1 60%, #3c8d92);
+    }
+    .neptune{
+    background: radial-gradient(circle at 30% 30%, #8fb0ff, #3d62d6 60%, #1b2f87);
+    }
+    .facts{
+    background-color: rgba(17, 24, 51, 0.75);
+    }
+    .fact-list{
+    list-style: none;
+    max-width: 760px;
+    }
+    .fact-list li{
+    padding: 18px 0 18px 22px;
+    border-left: 4px solid #ffc46b;
+    margin-bottom: 18px;
+    }
+    .fact-list h3{
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+    }
+    .fact-list p{
+    color: #c3cbee;
+    }
+    .about p{
+    max-width: 62ch;
+    color: #c3cbee;
+    }
+    .join{
+    padding: 80px 8%;
+    background-color: rgba(17, 24, 51, 0.75);
+    }
+    .join h2{
+    font-size: 2.2rem;
+    margin-bottom: 14px;
+    }
+    .join form{
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    }
+    .join label{
+    margin-bottom: 6px;
+    font-weight: bold;
+    }
+    .join input[type="text"],
+    .join input[type="email"],
+    .join input[type="tel"],
+    .join select,
+    .join textarea{
+    margin-bottom: 18px;
+    padding: 12px;
+    border: 1px solid #263059;
+    border-radius: 8px;
+    background-color: #0b1230;
+    color: #e8ecff;
+    font-family: inherit;
+    font-size: 1rem;
+    }
+    .join fieldset{
+    margin-bottom: 18px;
+    padding: 14px 16px;
+    border: 1px solid #263059;
+    border-radius: 8px;
+    }
+    .join legend{
+    padding: 0 8px;
+    font-weight: bold;
+    }
+    .join .choice{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: normal;
+    cursor: pointer;
+    }
+    .join .choice input{
+    margin-right: 8px;
+    accent-color: #ffc46b;
+    }
+    .join form > .choice{
+    margin-bottom: 22px;
+    }
+    .join .btn{
+    align-self: flex-start;
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    }
+    .join input:focus-visible,
+    .join select:focus-visible,
+    .join textarea:focus-visible{
+    outline: 3px solid #ffc46b;
+    outline-offset: 2px;
+    }
+    footer{
+    padding: 26px 8%;
+    text-align: center;
+    border-top: 1px solid #263059;
+    color: #9aa4cf;
+    font-size: 0.9rem;
+    }
+    @media (max-width: 1000px){
+    .card-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    }
+    @media (max-width: 700px){
+    .site-header{
+        flex-direction: column;
+        gap: 6px;
+    }
+    .site-header nav a{
+        margin: 0 12px;
+    }
+    .hero{
+        flex-direction: column-reverse;
+        justify-content: center;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        text-align: center;
+    }
+    .hero h1{
+        font-size: 2.2rem;
+    }
+    .hero-planet{
+        flex: none;
+        width: 190px;
+        height: 190px;
+    }
+    .card-grid{
+        grid-template-columns: 1fr;
+    }
+    }
+    @media (prefers-reduced-motion: reduce){
+    html{
+        scroll-behavior: auto;
+    }
+    }
