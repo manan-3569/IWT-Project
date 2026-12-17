@@ -1,7 +1,7 @@
 # Space Explorer
 A web page about the eight planets of our solar system, made for the IWT assignment.
 ## Live demo
-https://manan-2418.github.io/space-explorer/
+https://manan-3569.github.io/IWT-Project/
 ## About the project
 Space Explorer shows each planet as a card with its size, length of year, number of moons and an interesting fact. It also has a fun facts section. The page has a dark theme with a starry background.
 ## Technologies used
